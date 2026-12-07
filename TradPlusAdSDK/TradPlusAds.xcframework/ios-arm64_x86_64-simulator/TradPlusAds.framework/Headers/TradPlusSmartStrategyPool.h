@@ -17,6 +17,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, weak) TradPlusUnitManager *mainUnitManager;
 
 - (instancetype)initWithMainUnitManager:(TradPlusUnitManager *)mainUnitManager confModel:(TradPlusAdConfModel *)confModel;
+@property (nonatomic, strong, nullable) TPAdLoadOptions *loadOptions;
 - (void)startLoad;
 
 - (void)mainDidFirstLoadedWithItem:(TradPlusAdWaterfallItem *)item;

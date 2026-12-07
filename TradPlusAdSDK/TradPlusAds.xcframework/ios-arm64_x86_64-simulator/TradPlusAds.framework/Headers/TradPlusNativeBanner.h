@@ -6,6 +6,7 @@
 //  Copyright © 2021 TradPlus. All rights reserved.
 //
 
+#import <TradPlusAds/TPAdLoadOptions.h>
 #import <UIKit/UIKit.h>
 #import <TradPlusAds/TradPlusNativeRenderer.h>
 #import <TradPlusAds/MsCommon.h>
@@ -23,10 +24,27 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic,assign)BOOL autoShow;
 
 /// 加载广告
-/// @param sceneId 场景ID 没有则设置为nil 用于自动展示模式下
+/// @param sceneId 广告场景 ID，未配置场景时传 nil。
 - (void)loadAdWithSceneId:(nullable NSString *)sceneId;
 
+/// 手动加载原生横幅，可为本轮指定广告平台的请求方式。
+/// @param sceneId 广告场景 ID，未配置场景时传 nil。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithSceneId:(nullable NSString *)sceneId options:(nullable TPAdLoadOptions *)options;
+
 - (void)loadAdWithSceneId:(nullable NSString *)sceneId maxWaitTime:(NSTimeInterval)maxWaitTime;
+
+/// 手动加载原生横幅，可为本轮指定广告平台的请求方式。
+/// @param sceneId 广告场景 ID，未配置场景时传 nil。
+/// @param maxWaitTime 原生横幅当前忽略此参数，按实际加载结果回调。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithSceneId:(nullable NSString *)sceneId maxWaitTime:(NSTimeInterval)maxWaitTime options:(nullable TPAdLoadOptions *)options;
 
 /// 展示广告
 /// @param sceneId 场景ID 没有则设置为nil

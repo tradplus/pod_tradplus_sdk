@@ -109,6 +109,7 @@
 #import <TradPlusAds/TradPlusSmartStrategyPool.h>
 #import <TradPlusAds/TradPlusCompareItem.h>
 #import <TradPlusAds/TPPlatformLimit.h>
+#import <TradPlusAds/TPAdLoadOptions.h>
 #import <TradPlusAds/TPContentRatingHints.h>
 #import <TradPlusAds/TPContentSignals.h>
 #import <TradPlusAds/TPVungleModelManager.h>

@@ -1,3 +1,4 @@
+#import <TradPlusAds/TPAdLoadOptions.h>
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import <TradPlusAds/MsCommon.h>
@@ -19,7 +20,23 @@ NS_ASSUME_NONNULL_BEGIN
 
 ///加载广告
 - (void)loadAd;
+
+/// 手动加载积分墙，可为本轮指定广告平台的请求方式。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithOptions:(nullable TPAdLoadOptions *)options;
 - (void)loadAdWithMaxWaitTime:(NSTimeInterval)maxWaitTime;
+
+/// 手动加载积分墙，可为本轮指定广告平台的请求方式。
+/// @param maxWaitTime 等待加载结果的时长（秒）。到时若仍在等待且有可用缓存，可回调加载成功，无可用缓存时继续等待加载结果。
+///   传 0 使用广告位配置。已调用 openAutoLoadCallback 时忽略此参数。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithMaxWaitTime:(NSTimeInterval)maxWaitTime options:(nullable TPAdLoadOptions *)options;
 
 /// 显示广告
 /// @param sceneId 场景ID 可以为nil

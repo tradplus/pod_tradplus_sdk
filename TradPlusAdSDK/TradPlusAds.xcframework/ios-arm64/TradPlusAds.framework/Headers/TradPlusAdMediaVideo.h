@@ -6,6 +6,7 @@
 //  Copyright © 2023 TradPlus. All rights reserved.
 //
 
+#import <TradPlusAds/TPAdLoadOptions.h>
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import <TradPlusAds/MsCommon.h>
@@ -26,14 +27,56 @@ NS_ASSUME_NONNULL_BEGIN
 ///加载广告 v12.2.0新增 无需传入绑定UIView，
 ///加载完成可通过TradPlusMediaVideoAdObject 获取adView来展示
 - (void)loadAdWithRootViewController:(nullable UIViewController *)viewController mute:(BOOL)mute;
+
+/// 手动预加载贴片视频，加载完成后从广告对象获取 adView 用于展示。
+/// @param viewController 承载贴片视频的视图控制器，可传 nil。
+/// @param mute 传 YES 请求静音播放，传 NO 请求有声播放。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithRootViewController:(nullable UIViewController *)viewController mute:(BOOL)mute options:(nullable TPAdLoadOptions *)options;
 - (void)loadAdWithRootViewController:(nullable UIViewController *)viewController mute:(BOOL)mute maxWaitTime:(NSTimeInterval)maxWaitTime;
+
+/// 手动预加载贴片视频，加载完成后从广告对象获取 adView 用于展示。
+/// @param viewController 承载贴片视频的视图控制器，可传 nil。
+/// @param mute 传 YES 请求静音播放，传 NO 请求有声播放。
+/// @param maxWaitTime 等待加载结果的时长（秒）。到时若仍在等待且有可用缓存，可回调加载成功，无可用缓存时继续等待加载结果。
+///   传 0 使用广告位配置。已调用 openAutoLoadCallback 时忽略此参数。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithRootViewController:(nullable UIViewController *)viewController mute:(BOOL)mute maxWaitTime:(NSTimeInterval)maxWaitTime options:(nullable TPAdLoadOptions *)options;
 ///v12.2.0新增 返回下一个Ready的AD信息 无广告时返回nil
 - (nullable NSDictionary *)getReadyAdInfo;
 
 ///加载广告
 ///adContainer 绑定的UIView
 - (void)loadAd:(UIView *)adContainer viewController:(UIViewController *)viewController mute:(BOOL)mute;
+
+/// 手动加载贴片广告，并绑定指定的展示容器。
+/// @param adContainer 用于展示贴片广告的视图容器，必填。
+/// @param viewController 承载贴片视频的视图控制器，必填。
+/// @param mute 传 YES 请求静音播放，传 NO 请求有声播放。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAd:(UIView *)adContainer viewController:(UIViewController *)viewController mute:(BOOL)mute options:(nullable TPAdLoadOptions *)options;
 - (void)loadAd:(UIView *)adContainer viewController:(UIViewController *)viewController mute:(BOOL)mute maxWaitTime:(NSTimeInterval)maxWaitTime;
+
+/// 手动加载贴片广告，并绑定指定的展示容器。
+/// @param adContainer 用于展示贴片广告的视图容器，必填。
+/// @param viewController 承载贴片视频的视图控制器，必填。
+/// @param mute 传 YES 请求静音播放，传 NO 请求有声播放。
+/// @param maxWaitTime 等待加载结果的时长（秒）。到时若仍在等待且有可用缓存，可回调加载成功，无可用缓存时继续等待加载结果。
+///   传 0 使用广告位配置。已调用 openAutoLoadCallback 时忽略此参数。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAd:(UIView *)adContainer viewController:(UIViewController *)viewController mute:(BOOL)mute maxWaitTime:(NSTimeInterval)maxWaitTime options:(nullable TPAdLoadOptions *)options;
 
 /// 进入广告场景
 /// @param sceneId 场景ID 没有则设置为nil

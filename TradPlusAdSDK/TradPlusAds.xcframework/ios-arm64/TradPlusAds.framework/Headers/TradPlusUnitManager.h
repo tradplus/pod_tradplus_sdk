@@ -1,6 +1,7 @@
 
 
 #import <Foundation/Foundation.h>
+#import <TradPlusAds/TPAdLoadOptions.h>
 #import <TradPlusAds/TradPlusAdWaterfallItem.h>
 #import <TradPlusAds/TradPlusAdUnitCache.h>
 #import <TradPlusAds/TradPlusUnitError.h>
@@ -35,6 +36,7 @@
 - (BOOL)isOnStateQueue;
 - (void)loadAd;
 - (void)loadAdWithType:(TPLoadType)loadType;
+- (void)loadAdWithType:(TPLoadType)loadType options:(TPAdLoadOptions *)options;
 - (BOOL)checkReady;
 - (void)entryAdScenario:(NSString *)sceneId;
 - (void)logBase64Config;

@@ -11,9 +11,11 @@
 NS_ASSUME_NONNULL_BEGIN
 @class TradPlusUnitManager;
 
+@class TPAdLoadOptions;
 @interface TradPlusAutoLoadManager : NSObject
 
 - (void)startLoad;
+- (void)startLoadWithOptions:(TPAdLoadOptions *)options;
 - (void)stopLoad;
 - (void)loadSuccess;
 - (void)loadFail;

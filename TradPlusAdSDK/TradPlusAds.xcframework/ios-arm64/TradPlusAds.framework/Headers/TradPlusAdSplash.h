@@ -6,6 +6,7 @@
 //  Copyright © 2021 TradPlus. All rights reserved.
 //
 
+#import <TradPlusAds/TPAdLoadOptions.h>
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import <TradPlusAds/TradPlusAds.h>
@@ -33,7 +34,27 @@ NS_ASSUME_NONNULL_BEGIN
 
 ///加载广告
 - (void)loadAdWithWindow:(UIWindow *)window bottomView:(nullable UIView *)bottomView;
+
+/// 手动加载开屏，可为本轮指定广告平台的请求方式。
+/// @param window 展示开屏广告的窗口。
+/// @param bottomView 展示在开屏广告底部的自定义视图，无需底部视图时传 nil。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithWindow:(UIWindow *)window bottomView:(nullable UIView *)bottomView options:(nullable TPAdLoadOptions *)options;
 - (void)loadAdWithWindow:(UIWindow *)window bottomView:(nullable UIView *)bottomView maxWaitTime:(NSTimeInterval)maxWaitTime;
+
+/// 手动加载开屏，可为本轮指定广告平台的请求方式。
+/// @param window 展示开屏广告的窗口。
+/// @param bottomView 展示在开屏广告底部的自定义视图，无需底部视图时传 nil。
+/// @param maxWaitTime 等待加载结果的时长（秒）。到时若仍在等待且有可用缓存，可回调加载成功，无可用缓存时继续等待加载结果。
+///   传 0 使用广告位配置。已调用 openAutoLoadCallback 时忽略此参数。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithWindow:(UIWindow *)window bottomView:(nullable UIView *)bottomView maxWaitTime:(NSTimeInterval)maxWaitTime options:(nullable TPAdLoadOptions *)options;
 
 /// v9.7.0新增
 /// 进入广告场景
@@ -97,7 +118,25 @@ NS_ASSUME_NONNULL_BEGIN
 //v13.8.0新增API 用户在展示时传入window
 //Sigmob开屏点击后无法弹出落地页
 - (void)loadAdWithBottomView:(nullable UIView *)bottomView;
+
+/// 手动预加载开屏广告，在展示时通过 showWithWindow: 指定窗口。
+/// @param bottomView 展示在开屏广告底部的自定义视图，无需底部视图时传 nil。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithBottomView:(nullable UIView *)bottomView options:(nullable TPAdLoadOptions *)options;
 - (void)loadAdWithBottomView:(nullable UIView *)bottomView maxWaitTime:(NSTimeInterval)maxWaitTime;
+
+/// 手动预加载开屏广告，在展示时通过 showWithWindow: 指定窗口。
+/// @param bottomView 展示在开屏广告底部的自定义视图，无需底部视图时传 nil。
+/// @param maxWaitTime 等待加载结果的时长（秒）。到时若仍在等待且有可用缓存，可回调加载成功，无可用缓存时继续等待加载结果。
+///   传 0 使用广告位配置。已调用 openAutoLoadCallback 时忽略此参数。
+/// @param options 使用 TPAdLoadOptionsBuilder 按平台设置，仅用于本轮手动加载。传 nil 或空规则时按常规策略加载。
+///   - TPPlatformRequestModeBlockAll：跳过指定平台的新广告请求、竞价及 Token 预热。
+///   - TPPlatformRequestModeTokenOnly：同样跳过新广告请求和竞价，仅为符合条件的 S2S 广告源异步预热 Token。
+///   未设置的平台照常加载，已缓存且仍有效的广告可继续展示。
+- (void)loadAdWithBottomView:(nullable UIView *)bottomView maxWaitTime:(NSTimeInterval)maxWaitTime options:(nullable TPAdLoadOptions *)options;
 - (void)showWithWindow:(UIWindow *)window;
 - (void)showWithWindow:(UIWindow *)window sceneId:(nullable NSString *)sceneId;
 - (void)showWithWindow:(UIWindow *)window renderingViewClass:(Class)renderingViewClass;

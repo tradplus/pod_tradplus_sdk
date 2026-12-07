@@ -7,7 +7,10 @@
 //
 
 #import <Foundation/Foundation.h>
+#import <TradPlusAds/MsCommon.h>
 #import <TradPlusAds/TradPlusDataModel.h>
+
+@class TPAdLoadOptions;
 
 @interface TradPlusAdConfModel : TradPlusDataModel<NSCopying>
 
@@ -116,5 +119,12 @@
 @property (nonatomic,copy)NSString *exchange_rate;
 
 - (BOOL)hasValidSmartStrategy;
+
+/// 未命中规则时返回原配置，命中时返回本轮过滤后的配置。
+/// 本轮每个被过滤的广告源配置 ID 只触发一次 onFilteredSource，并传入过滤前的序号。
+- (TradPlusAdConfModel *)configForLoadOptions:(TPAdLoadOptions *)options
+                            onFilteredSource:(void (^)(NSDictionary *source, TPForbidNetworkType sourceType, NSInteger waterfallIndex))onFilteredSource;
+@property (nonatomic, readonly) BOOL hasFilteredBiddingCandidates;
+- (BOOL)allowsResponsePlacement:(id)placement;
 
 @end

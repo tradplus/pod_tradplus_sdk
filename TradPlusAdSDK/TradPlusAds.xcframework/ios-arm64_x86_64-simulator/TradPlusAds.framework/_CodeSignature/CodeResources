@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/MSConstants.h</key>
 		<data>
-		xhhbpmGXnkp48QgDTJwo24Bnn/o=
+		DK7qkZy/Kuj2I2awsHHr6oLylTI=
 		</data>
 		<key>Headers/MSDiskLRUCache.h</key>
 		<data>
@@ -67,6 +67,10 @@
 		<key>Headers/TPAdInfoHandler.h</key>
 		<data>
 		mYt6gsSWT3Ef5+U/s+Tv8Gxz3xI=
+		</data>
+		<key>Headers/TPAdLoadOptions.h</key>
+		<data>
+		I+g4nVarl3MvY7/wls7XwIFjpRU=
 		</data>
 		<key>Headers/TPAdapterLoaderManager.h</key>
 		<data>
@@ -202,7 +206,7 @@
 		</data>
 		<key>Headers/TradPlusAdBanner.h</key>
 		<data>
-		qqUxIAsMQKolaVy7a/84MQwdKMA=
+		4u8SXrSQd5ReT6OPytbnLYotiEA=
 		</data>
 		<key>Headers/TradPlusAdCacheManager.h</key>
 		<data>
@@ -214,7 +218,7 @@
 		</data>
 		<key>Headers/TradPlusAdConfModel.h</key>
 		<data>
-		XxLQY0fPjHNw/U3oc0ehzSuqkhg=
+		qvCdDeoDPjeAJSsVg3bZ2ieH5PE=
 		</data>
 		<key>Headers/TradPlusAdCustomVideoPaster.h</key>
 		<data>
@@ -222,7 +226,7 @@
 		</data>
 		<key>Headers/TradPlusAdInterstitial.h</key>
 		<data>
-		eBxIr/Z+Wf+7ProWBshOexOyp5o=
+		hmqUtH+2HBUKhQyZgcynCdyxea4=
 		</data>
 		<key>Headers/TradPlusAdInterstitialObject.h</key>
 		<data>
@@ -238,7 +242,7 @@
 		</data>
 		<key>Headers/TradPlusAdMediaVideo.h</key>
 		<data>
-		AkkJdm/oyzvNZohcXh1l71lutQE=
+		gTYHpV5Umhzfhsm10p4zll4aOi4=
 		</data>
 		<key>Headers/TradPlusAdMediaVideoCallback.h</key>
 		<data>
@@ -250,7 +254,7 @@
 		</data>
 		<key>Headers/TradPlusAdNative.h</key>
 		<data>
-		YzzhRFVSGaZsM9lPZHvxtK5XMVs=
+		FMcTA1h4aY0BfvSAAIQhMmONrLA=
 		</data>
 		<key>Headers/TradPlusAdNativeItem.h</key>
 		<data>
@@ -262,7 +266,7 @@
 		</data>
 		<key>Headers/TradPlusAdOfferwall.h</key>
 		<data>
-		BdTi1tUGDRcZIzUulxKUfLLh5xk=
+		eFzDjEqnjnIXRIBzIrJeSGqt4Ig=
 		</data>
 		<key>Headers/TradPlusAdRes.h</key>
 		<data>
@@ -270,7 +274,7 @@
 		</data>
 		<key>Headers/TradPlusAdRewarded.h</key>
 		<data>
-		0BuDz40ij/PMmrQ9+1jjmjS9p/M=
+		unYfkSD9lu1XO/A2dTflS4qnVHA=
 		</data>
 		<key>Headers/TradPlusAdRewardedObject.h</key>
 		<data>
@@ -278,7 +282,7 @@
 		</data>
 		<key>Headers/TradPlusAdSplash.h</key>
 		<data>
-		j0g2o/+wy9U4Kj51B48n6CVEYNs=
+		r1LCBx9r0MJNbrWALqFG4ygpjp4=
 		</data>
 		<key>Headers/TradPlusAdSplashObject.h</key>
 		<data>
@@ -298,7 +302,7 @@
 		</data>
 		<key>Headers/TradPlusAds.h</key>
 		<data>
-		3FhBsgTkRWF0wBd6c93kqHT4SjM=
+		U1uqw1AfaZnlrpN9PvvEWhIJgtY=
 		</data>
 		<key>Headers/TradPlusAdsourceplacementModel.h</key>
 		<data>
@@ -306,7 +310,7 @@
 		</data>
 		<key>Headers/TradPlusAutoLoadManager.h</key>
 		<data>
-		SwM8X83diZg88sUG2F+7m0btvVM=
+		O8eScil+tnA5A7PH4mY32evrgv4=
 		</data>
 		<key>Headers/TradPlusBannerRenderer.h</key>
 		<data>
@@ -338,7 +342,7 @@
 		</data>
 		<key>Headers/TradPlusBiddingTokenOperation.h</key>
 		<data>
-		TGpBXpszn+3reI55YPO6Bf30388=
+		+tzNQgtJ9iLqRxIwKeywk8cHbkQ=
 		</data>
 		<key>Headers/TradPlusBottomManager.h</key>
 		<data>
@@ -398,7 +402,7 @@
 		</data>
 		<key>Headers/TradPlusNativeBanner.h</key>
 		<data>
-		E0oc3anKpfSryoTN7WJ/azXfAQQ=
+		faxhL4413qMdXNenBVQvHecWHGg=
 		</data>
 		<key>Headers/TradPlusNativeBannerRectangleTemplate.h</key>
 		<data>
@@ -422,7 +426,7 @@
 		</data>
 		<key>Headers/TradPlusNativeSplash.h</key>
 		<data>
-		4brgWouRpVZu2Ha1M3WQ0GEVd4g=
+		0ccyWkr+i/CH8u03MQfMjhPOIh0=
 		</data>
 		<key>Headers/TradPlusNativeSplashTemplate.h</key>
 		<data>
@@ -442,7 +446,7 @@
 		</data>
 		<key>Headers/TradPlusSmartStrategyPool.h</key>
 		<data>
-		g0G0KN8GyFb4sWvaNclObhbpYuw=
+		Se8hO906STy5lvcrWUOv55sIBN8=
 		</data>
 		<key>Headers/TradPlusUID2Info.h</key>
 		<data>
@@ -458,7 +462,7 @@
 		</data>
 		<key>Headers/TradPlusUnitManager.h</key>
 		<data>
-		SDuFkG7gB+qmyZbHlOD8anM1rEo=
+		hfMdn65Q50ccFGRYXZ5v3GnXe/g=
 		</data>
 		<key>Headers/TradPlusUseTime.h</key>
 		<data>
@@ -478,7 +482,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xX1tZsFHL0+m6bnGWzEcq9+jq44=
+		SUpw3ffN2pb5jp/6oKxvodsCx64=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -498,7 +502,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pxXKjZnipyvDoDCJxWDUGzTvu1NlpwIIPcjLe+YlPkk=
+			K5lBkpLQyzKI1XcfaWALwrPLAuDHeeVi44PuvbCpG20=
 			</data>
 		</dict>
 		<key>Headers/MSDiskLRUCache.h</key>
@@ -597,6 +601,13 @@
 			<key>hash2</key>
 			<data>
 			zb6nMBJl7qtms4KKLlPcPotb7c87W8Q5bD3+EIR+Pcc=
+			</data>
+		</dict>
+		<key>Headers/TPAdLoadOptions.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			C4cG4wrHzjbYKqoY5a6ENrUnx7qXb/hNJ9dGjjzE52I=
 			</data>
 		</dict>
 		<key>Headers/TPAdapterLoaderManager.h</key>
@@ -834,7 +845,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1TBZ1Wf9TKqaEcMJAPvgRBu8aFdepUo6EVVExIRafLk=
+			SUdV8EKbHXzVwilTE79bQFd3qoRGhhhO955TIHbK8tM=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdCacheManager.h</key>
@@ -855,7 +866,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Nzch32CKCLUc0txXn1fi64ZmJzCE5I6jHjIixvpnydE=
+			3Hpq6yin3XK/zRLJ/06Jh21E3UzBGzho1js+5ej1xoo=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdCustomVideoPaster.h</key>
@@ -869,7 +880,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IcaCaYgE3ujAH3/NTZpd396VL+KcvbHRTcWRYo2dJT4=
+			uQFq/EHla6XHxr/9DuW1Zn7AaG52IUkEM4+adq0fSxo=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdInterstitialObject.h</key>
@@ -897,7 +908,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ijIxjZfygwS1euCJWMMtoVdH2QNNFlrk5e5OvxpdUMU=
+			jNTFWElI7H/oGNF0doIEtrc5sJs/NHkbL/wRcVnKCDg=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdMediaVideoCallback.h</key>
@@ -918,7 +929,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rg7nj/lU1T2ZWOuInIArjmqEbRBM9PrmNRkFJk5aXn4=
+			u6jgin/4vETFp88fTMvXgreWK+j2GjWWRLlAIrqOm88=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdNativeItem.h</key>
@@ -939,7 +950,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Xa+HYeNwVqYhf/9FEFRP0+U81kF5Hge6nEVF4LHO1o=
+			xWKw+nS/I9s+wjV3mzHTMH4S+icZnDPirUY+a2/6UK4=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdRes.h</key>
@@ -953,7 +964,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZEn7lV/whDR1SVTfCOW/ery/ZrNf3GZSKn7Y3xuO6rc=
+			Yi+Ly775OjjEMiGBq5TK80SviuTVx4a0xWMitEcpmnA=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdRewardedObject.h</key>
@@ -967,7 +978,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fUooaOlfA46Sh2W4Wmc25enF+UshImz7oOI9iC1ggDw=
+			+vJmGAcrX5G/BjK5YCd9pMpN3w/y7BT7+qMax2IPwVw=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdSplashObject.h</key>
@@ -1002,7 +1013,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			46HQC8VvJmjoJk3TZ8SYPNClNXGSNQSWQXZMezLEaJg=
+			So149AhrbXIMQ/UTUACFHNx6wCQsScuzmIeskg5VBKM=
 			</data>
 		</dict>
 		<key>Headers/TradPlusAdsourceplacementModel.h</key>
@@ -1016,7 +1027,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FUeCdmao094r9KrnwRKPZJaA0XOCsRQziG06iujEma0=
+			GqCMzKQWRFZwul1s4c+Wy2FhCcsqlsdgwem4wD7U58c=
 			</data>
 		</dict>
 		<key>Headers/TradPlusBannerRenderer.h</key>
@@ -1072,7 +1083,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OM+xrmrJpJQSqa3cnCLOr1II9Cs+9ZfAFfCZzou2Ab8=
+			6sh5775sevQr+1le/dENPWKit+e6KL/T0dPz0ZYAnCw=
 			</data>
 		</dict>
 		<key>Headers/TradPlusBottomManager.h</key>
@@ -1177,7 +1188,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Vp1/24zfCaLuBfKxeHzxu4HdH9IRyus3e7N0r3XV38=
+			DsAZr8MWSg6ROmvaA4TiyKMn4cUhwoym+JWDycntpYA=
 			</data>
 		</dict>
 		<key>Headers/TradPlusNativeBannerRectangleTemplate.h</key>
@@ -1219,7 +1230,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jTB+2VgGuTte3MNauzGSYI0CXehaXWbIzezR+M0Qxkk=
+			LPSkely0CtAq1i7Yoan72xEN5ZUX0wmewTsQgLrpXJY=
 			</data>
 		</dict>
 		<key>Headers/TradPlusNativeSplashTemplate.h</key>
@@ -1254,7 +1265,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			94F8ghlAuM6AXaf0hyfjhH+dSUhipnTL2Z4u/OvdTwI=
+			mQUKQRyiwmr6XcAVxKCDyFEfNT99v1PXnzleKSJEwsY=
 			</data>
 		</dict>
 		<key>Headers/TradPlusUID2Info.h</key>
@@ -1282,7 +1293,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ka1X0biuthlVcPvvTJjf1lSfPN+gYhfpzg8kTovoViU=
+			DgS8b4qe+NigPhO/Bh23zDT6PFA2B9jauicpd9JourE=
 			</data>
 		</dict>
 		<key>Headers/TradPlusUseTime.h</key>
